@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "React kya hai?",
+    "options": [
+      "Programming language",
+      "JavaScript library",
+      "Framework",
+      "Database"
+    ],
+    "answer": "JavaScript library"
+  },
+  {
+    "id": 2,
+    "question": "React mein component kya hota hai?",
+    "options": [
+      "CSS file",
+      "Reusable UI part",
+      "Database table",
+      "API"
+    ],
+    "answer": "Reusable UI part"
+  },
+  {
+    "id": 3,
+    "question": "useState kis liye use hota hai?",
+    "options": [
+      "API call ke liye",
+      "Routing ke liye",
+      "State manage karne ke liye",
+      "Styling ke liye"
+    ],
+    "answer": "State manage karne ke liye"
+  },
+  {
+    "id": 4,
+    "question": "JSX kya hota hai?",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript ka syntax extension",
+      "Browser"
+    ],
+    "answer": "JavaScript ka syntax extension"
+  },
+  {
+    "id": 5,
+    "question": "React mein data ka flow kaisa hota hai?",
+    "options": [
+      "Bottom se top",
+      "Two way",
+      "Top se bottom",
+      "Random"
+    ],
+    "answer": "Top se bottom"
+  },
+  {
+    "id": 6,
+    "question": "React mein props ka use kya hai?",
+    "options": [
+      "Component ke state ko change karne ke liye",
+      "Parent se child component data bhejne ke liye",
+      "Styling ke liye",
+      "Routing ke liye"
+    ],
+    "answer": "Parent se child component data bhejne ke liye"
+  },
+  {
+    "id": 7,
+    "question": "useEffect hook kis liye use hota hai?",
+    "options": [
+      "State create karne ke liye",
+      "Side effects handle karne ke liye",
+      "Routing manage karne ke liye",
+      "CSS apply karne ke liye"
+    ],
+    "answer": "Side effects handle karne ke liye"
+  },
+  {
+    "id": 8,
+    "question": "React mein key prop ka use kyun hota hai?",
+    "options": [
+      "Elements ko uniquely identify karne ke liye",
+      "State update karne ke liye",
+      "API call ke liye",
+      "Component styling ke liye"
+    ],
+    "answer": "Elements ko uniquely identify karne ke liye"
+  },
+  {
+    "id": 9,
+    "question": "React Router ka use kya hai?",
+    "options": [
+      "State management ke liye",
+      "Routing aur navigation ke liye",
+      "Styling ke liye",
+      "Database connection ke liye"
+    ],
+    "answer": "Routing aur navigation ke liye"
+  },
+  {
+    "id": 10,
+    "question": "React mein useMemo hook kis liye use hota hai?",
+    "options": [
+      "Component ko mount karne ke liye",
+      "Performance optimize karne ke liye",
+      "State update ke liye",
+      "Props validate karne ke liye"
+    ],
+    "answer": "Performance optimize karne ke liye"
+  }
+]
